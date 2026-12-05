@@ -22,4 +22,23 @@ stopifnot(inherits(try(mesurer_deformation(transforme), silent = TRUE), "try-err
 
 nuage <- normaliser_nuage(c(3, 5), c(-1, 1), "test")
 stopifnot(diff(range(nuage$x)) == 1, diff(range(nuage$y)) == 1)
-cat("Sélection, mesure et invariance d'échelle : OK\n")
+
+points <- data.frame(x_pixel = 0:3, y_pixel = 0:3,
+                     x_km = 10 + 2 * (0:3), y_km = 20 - 3 * (0:3))
+ajuste <- ajuster_echelles(points)
+stopifnot(isTRUE(all.equal(unname(ajuste$coefficients), c(10, 2, 20, -3))),
+          max(ajuste$villes$ecart_km) < 1e-10,
+          max(ajuste$villes$ecart_sans_ville_km) < 1e-10)
+points$x_km[4] <- points$x_km[4] + 6
+ajuste <- ajuster_echelles(points)
+stopifnot(abs(ajuste$villes$ecart_sans_ville_km[4] - 6) < 1e-10,
+          ajuste$villes$ecart_sans_ville_km[4] > ajuste$villes$ecart_km[4])
+points$x_pixel <- 1
+stopifnot(inherits(try(ajuster_echelles(points), silent = TRUE), "try-error"))
+points$x_pixel <- c(0, 1, 1, 1)
+stopifnot(inherits(try(ajuster_echelles(points), silent = TRUE), "try-error"))
+stopifnot(inherits(try(ajuster_echelles(points[1:2, ]), silent = TRUE), "try-error"))
+points$x_pixel <- 0:3
+points$y_km <- 20 + 3 * (0:3)
+stopifnot(inherits(try(ajuster_echelles(points), silent = TRUE), "try-error"))
+cat("Sélection, mesure, superposition et validation : OK\n")
