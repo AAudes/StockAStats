@@ -1,5 +1,10 @@
 source("analyse_arbres.R", encoding = "UTF-8")
 
+classement <- classer_genres(c("Platanus", "Acer", "Fraxinus", NA, ""))
+stopifnot(identical(as.character(classement),
+                    c("Platanus", "Acer", "Autres / inconnu", "Autres / inconnu",
+                      "Autres / inconnu")))
+
 rectangle <- function(xmin, ymin, xmax, ymax) {
   st_polygon(list(rbind(c(xmin, ymin), c(xmax, ymin), c(xmax, ymax),
                         c(xmin, ymax), c(xmin, ymin))))

@@ -2,6 +2,23 @@ library(sf)
 library(ggplot2)
 library(dplyr)
 
+couleurs_genres <- c(
+  Platanus = "#0072B2", Aesculus = "#D55E00", Tilia = "#009E73",
+  Acer = "#8856A7", Styphnolobium = "#A07800", Prunus = "#CC4E87",
+  Quercus = "#985D36", Pinus = "#00A2AD", "Autres / inconnu" = "#858B89"
+)
+noms_genres <- c(
+  Platanus = "Platanes", Aesculus = "Marronniers", Tilia = "Tilleuls",
+  Acer = "Érables", Styphnolobium = "Sophoras", Prunus = "Prunus",
+  Quercus = "Chênes", Pinus = "Pins", "Autres / inconnu" = "Autres / inconnu"
+)
+
+classer_genres <- function(genre) {
+  principaux <- names(couleurs_genres)[names(couleurs_genres) != "Autres / inconnu"]
+  facteur <- ifelse(!is.na(genre) & genre %in% principaux, genre, "Autres / inconnu")
+  factor(facteur, levels = names(couleurs_genres))
+}
+
 lire_arbres <- function(path = file.path("data", "arbres.csv.gz")) {
   if (!file.exists(path)) stop("Données des arbres introuvables : ", path)
   arbres <- readr::read_delim(
@@ -116,16 +133,23 @@ theme_article <- function() {
 
 dessiner_arbres <- function(resultats, zones) {
   points <- st_coordinates(resultats$arbres)
-  donnees <- data.frame(x = points[, 1], y = points[, 2])
+  donnees <- data.frame(x = points[, 1], y = points[, 2],
+                        genre = classer_genres(resultats$arbres$genre))
+  set.seed(42)
+  donnees <- donnees[sample.int(nrow(donnees)), ]
   ggplot() +
     geom_sf(data = zones$arrondissements, fill = "#F5F4EA", colour = "#D3DCD2", linewidth = 0.3) +
     geom_sf(data = zones$bois, fill = "#E1E9DD", colour = "#A9BBAB", linewidth = 0.3) +
-    geom_point(data = donnees, aes(x, y), colour = "#187358", alpha = 0.28, size = 0.18) +
+    geom_point(data = donnees, aes(x, y, colour = genre), alpha = 0.7, size = 0.2) +
+    scale_colour_manual(values = couleurs_genres, labels = noms_genres, name = NULL,
+                        drop = FALSE, guide = guide_legend(nrow = 3, byrow = TRUE,
+                                                          override.aes = list(alpha = 1, size = 4))) +
     coord_sf(crs = st_crs(2154), expand = FALSE) +
-    labs(title = "Les arbres recensés dans Paris",
-         subtitle = "Un point par arbre municipal localisé, hors périmètres des deux bois",
+    labs(title = "Les arbres de Paris, par genre botanique",
+         subtitle = "Un point par arbre recensé · hors périmètres des deux bois",
          caption = "Source : Ville de Paris / Paris Data, ODbL · Données du 4 décembre 2026") +
-    theme_article()
+    theme_article() +
+    theme(legend.position = "bottom", legend.text = element_text(size = 10))
 }
 
 dessiner_densite <- function(resultats, zones) {
@@ -160,7 +184,8 @@ dessiner_genres <- function(resultats) {
   genres <- head(resultats$genres, 10)
   genres$genre <- factor(genres$genre, levels = rev(genres$genre))
   ggplot(genres, aes(x = nombre, y = genre)) +
-    geom_col(fill = "#278264", width = 0.72) +
+    geom_col(aes(fill = classer_genres(as.character(genre))), width = 0.72) +
+    scale_fill_manual(values = couleurs_genres, guide = "none") +
     geom_text(aes(label = format(nombre, big.mark = " ", scientific = FALSE)),
               hjust = -0.15, colour = "#28483D", size = 3.8) +
     scale_x_continuous(expand = expansion(mult = c(0, 0.18)),
@@ -192,7 +217,7 @@ main <- function() {
   write.csv(resultats$indicateurs, file.path("graphs", "indicateurs.csv"),
             row.names = FALSE, fileEncoding = "UTF-8")
   ggsave(file.path("graphs", "arbres.png"), dessiner_arbres(resultats, zones),
-         width = 11, height = 8, dpi = 180, bg = "white", device = ragg::agg_png)
+         width = 11, height = 9, dpi = 180, bg = "white", device = ragg::agg_png)
   ggsave(file.path("graphs", "densite.png"), dessiner_densite(resultats, zones),
          width = 11, height = 8, dpi = 180, bg = "white", device = ragg::agg_png)
   ggsave(file.path("graphs", "genres.png"), dessiner_genres(resultats),

@@ -65,7 +65,10 @@ nombre total d'arbres et accès aux espaces verts sont des notions différentes.
 La comparaison avec 2020 ne mesure pas une évolution nette des arbres : les
 périmètres, données et méthodes peuvent différer.
 
-Les graphiques classent les **genres**, pas les espèces ; leurs pourcentages
+La carte distingue les huit genres les plus fréquents de cette sélection ;
+les autres genres et les genres manquants sont regroupés en gris. L'ordre des
+points est mélangé avec une graine fixe pour ne pas placer systématiquement un
+genre au-dessus des autres. Les graphiques classent les **genres**, pas les espèces ; leurs pourcentages
 utilisent tous les arbres du périmètre, y compris ceux dont le genre est absent.
 La hauteur médiane utilise uniquement les hauteurs strictement positives : zéro
 et valeurs absentes sont exclus et la qualité des mesures n'est pas vérifiée
