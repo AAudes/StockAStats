@@ -1,0 +1,5 @@
+condition;signal_suiveur;effectif
+sans_signal;sans_signal;52
+sans_signal;avec_signal;48
+avec_signal;sans_signal;36
+avec_signal;avec_signal;64
