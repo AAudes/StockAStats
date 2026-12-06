@@ -1,0 +1,5 @@
+"methode","parties","moyenne_questions","minimum","maximum"
+"Methode 0 : un nom a la fois",24,12.5,1,24
+"Methode 1 : attribut aleatoire",10000,5.6784,2,12
+"Methode 2 : meilleur attribut",10000,5.2908,2,10
+"Methode 3 : attributs combines",24,4.66666666666667,4,5
