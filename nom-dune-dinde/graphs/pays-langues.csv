@@ -1,0 +1,414 @@
+"territoire","code_pays","code_langue","langue_source","langue","mot","translitteration","categorie","reference","incertitude","source"
+"Aruba","ABW","nld","Dutch","néerlandais","kalkoen","","Calicut","Calicut en Inde","non","https://www.dbnl.org/tekst/_tij003200201_01/_tij003200201_01_0004.php"
+"Aruba","ABW","pap","Papiamento",,,,,,,
+"Afghanistan","AFG","prs","Dari",,,,,,,
+"Afghanistan","AFG","pus","Pashto",,,,,,,
+"Afghanistan","AFG","tuk","Turkmen",,,,,,,
+"Angola","AGO","por","Portuguese","portugais","peru","","Pérou ?","Pérou","oui","https://dicionario.priberam.org/peru"
+"Anguilla","AIA","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Åland Islands","ALA","swe","Swedish","suédois","kalkon","","Calicut","Calicut en Inde","non","https://svenska.se/?activeTab=saob&id=9340453&exactMatch=true&q=kalkon"
+"Albania","ALB","sqi","Albanian",,,,,,,
+"Andorra","AND","cat","Catalan",,,,,,,
+"United Arab Emirates","ARE","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Argentina","ARG","grn","Guaraní",,,,,,,
+"Argentina","ARG","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Armenia","ARM","hye","Armenian",,,,,,,
+"American Samoa","ASM","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"American Samoa","ASM","smo","Samoan",,,,,,,
+"Antarctica","ATA",,,,,,,,,
+"French Southern and Antarctic Lands","ATF","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Antigua and Barbuda","ATG","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Australia","AUS","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Austria","AUT","bar","Austro-Bavarian German",,,,,,,
+"Azerbaijan","AZE","aze","Azerbaijani",,,,,,,
+"Azerbaijan","AZE","rus","Russian","russe","индюк","indyuk","Inde","Inde","non","https://en.wiktionary.org/wiki/индюк#Russian"
+"Burundi","BDI","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Burundi","BDI","run","Kirundi",,,,,,,
+"Belgium","BEL","deu","German","allemand","Truthahn","","Autres noms","Parade menaçante","non","https://www.duden.de/rechtschreibung/Truthahn"
+"Belgium","BEL","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Belgium","BEL","nld","Dutch","néerlandais","kalkoen","","Calicut","Calicut en Inde","non","https://www.dbnl.org/tekst/_tij003200201_01/_tij003200201_01_0004.php"
+"Benin","BEN","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Burkina Faso","BFA","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Bangladesh","BGD","ben","Bengali",,,,,,,
+"Bulgaria","BGR","bul","Bulgarian",,,,,,,
+"Bahrain","BHR","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Bahamas","BHS","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Bosnia and Herzegovina","BIH","bos","Bosnian",,,,,,,
+"Bosnia and Herzegovina","BIH","hrv","Croatian",,,,,,,
+"Bosnia and Herzegovina","BIH","srp","Serbian",,,,,,,
+"Saint Barthélemy","BLM","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Saint Helena, Ascension and Tristan da Cunha","SHN","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Belarus","BLR","bel","Belarusian",,,,,,,
+"Belarus","BLR","rus","Russian","russe","индюк","indyuk","Inde","Inde","non","https://en.wiktionary.org/wiki/индюк#Russian"
+"Belize","BLZ","bjz","Belizean Creole",,,,,,,
+"Belize","BLZ","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Belize","BLZ","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Bermuda","BMU","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Bolivia","BOL","aym","Aymara",,,,,,,
+"Bolivia","BOL","grn","Guaraní",,,,,,,
+"Bolivia","BOL","que","Quechua",,,,,,,
+"Bolivia","BOL","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Caribbean Netherlands","BES","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Caribbean Netherlands","BES","nld","Dutch","néerlandais","kalkoen","","Calicut","Calicut en Inde","non","https://www.dbnl.org/tekst/_tij003200201_01/_tij003200201_01_0004.php"
+"Caribbean Netherlands","BES","pap","Papiamento",,,,,,,
+"Brazil","BRA","por","Portuguese","portugais","peru","","Pérou ?","Pérou","oui","https://dicionario.priberam.org/peru"
+"Barbados","BRB","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Brunei","BRN","msa","Malay","malais","ayam belanda","","Pays-Bas","Pays-Bas","non","https://en.wiktionary.org/wiki/ayam_belanda#Malay"
+"Bhutan","BTN","dzo","Dzongkha",,,,,,,
+"Bouvet Island","BVT","nor","Norwegian",,,,,,,
+"Botswana","BWA","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Botswana","BWA","tsn","Tswana",,,,,,,
+"Central African Republic","CAF","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Central African Republic","CAF","sag","Sango",,,,,,,
+"Canada","CAN","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Canada","CAN","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Cocos (Keeling) Islands","CCK","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Switzerland","CHE","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Switzerland","CHE","gsw","Swiss German",,,,,,,
+"Switzerland","CHE","ita","Italian","italien","tacchino","","Autres noms","Cri","non","https://www.treccani.it/vocabolario/tacchino/"
+"Switzerland","CHE","roh","Romansh",,,,,,,
+"Chile","CHL","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"China","CHN","zho","Chinese",,,,,,,
+"Ivory Coast","CIV","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Cameroon","CMR","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Cameroon","CMR","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"DR Congo","COD","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"DR Congo","COD","kon","Kikongo",,,,,,,
+"DR Congo","COD","lin","Lingala",,,,,,,
+"DR Congo","COD","lua","Tshiluba",,,,,,,
+"DR Congo","COD","swa","Swahili",,,,,,,
+"Congo","COG","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Congo","COG","kon","Kikongo",,,,,,,
+"Congo","COG","lin","Lingala",,,,,,,
+"Cook Islands","COK","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Cook Islands","COK","rar","Cook Islands Māori",,,,,,,
+"Colombia","COL","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Comoros","COM","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Comoros","COM","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Comoros","COM","zdj","Comorian",,,,,,,
+"Cape Verde","CPV","por","Portuguese","portugais","peru","","Pérou ?","Pérou","oui","https://dicionario.priberam.org/peru"
+"Costa Rica","CRI","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Cuba","CUB","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Curaçao","CUW","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Curaçao","CUW","nld","Dutch","néerlandais","kalkoen","","Calicut","Calicut en Inde","non","https://www.dbnl.org/tekst/_tij003200201_01/_tij003200201_01_0004.php"
+"Curaçao","CUW","pap","Papiamento",,,,,,,
+"Christmas Island","CXR","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Cayman Islands","CYM","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Cyprus","CYP","ell","Greek",,,,,,,
+"Cyprus","CYP","tur","Turkish","turc","hindi","","Inde","Inde","non","https://en.wiktionary.org/wiki/hindi#Turkish"
+"Czechia","CZE","ces","Czech",,,,,,,
+"Czechia","CZE","slk","Slovak",,,,,,,
+"Germany","DEU","deu","German","allemand","Truthahn","","Autres noms","Parade menaçante","non","https://www.duden.de/rechtschreibung/Truthahn"
+"Djibouti","DJI","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Djibouti","DJI","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Dominica","DMA","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Denmark","DNK","dan","Danish","danois","kalkun","","Calicut","Calicut en Inde","non","https://ordnet.dk/ods/ordbog?query=kalkun"
+"Dominican Republic","DOM","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Algeria","DZA","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Ecuador","ECU","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Egypt","EGY","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Eritrea","ERI","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Eritrea","ERI","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Eritrea","ERI","tir","Tigrinya",,,,,,,
+"Western Sahara","ESH","ber","Berber",,,,,,,
+"Western Sahara","ESH","mey","Hassaniya",,,,,,,
+"Western Sahara","ESH","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Spain","ESP","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Estonia","EST","est","Estonian",,,,,,,
+"Ethiopia","ETH","amh","Amharic",,,,,,,
+"Finland","FIN","fin","Finnish","finnois","kalkkuna","","Calicut","Calicut en Inde","non","https://en.wiktionary.org/wiki/kalkkuna#Finnish"
+"Finland","FIN","swe","Swedish","suédois","kalkon","","Calicut","Calicut en Inde","non","https://svenska.se/?activeTab=saob&id=9340453&exactMatch=true&q=kalkon"
+"Fiji","FJI","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Fiji","FJI","fij","Fijian",,,,,,,
+"Fiji","FJI","hif","Fiji Hindi",,,,,,,
+"Falkland Islands","FLK","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"France","FRA","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Faroe Islands","FRO","dan","Danish","danois","kalkun","","Calicut","Calicut en Inde","non","https://ordnet.dk/ods/ordbog?query=kalkun"
+"Faroe Islands","FRO","fao","Faroese",,,,,,,
+"Micronesia","FSM","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Gabon","GAB","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"United Kingdom","GBR","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Georgia","GEO","kat","Georgian",,,,,,,
+"Guernsey","GGY","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Guernsey","GGY","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Guernsey","GGY","nfr","Guernésiais",,,,,,,
+"Ghana","GHA","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Gibraltar","GIB","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Guinea","GIN","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Guadeloupe","GLP","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Gambia","GMB","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Guinea-Bissau","GNB","por","Portuguese","portugais","peru","","Pérou ?","Pérou","oui","https://dicionario.priberam.org/peru"
+"Guinea-Bissau","GNB","pov","Upper Guinea Creole",,,,,,,
+"Equatorial Guinea","GNQ","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Equatorial Guinea","GNQ","por","Portuguese","portugais","peru","","Pérou ?","Pérou","oui","https://dicionario.priberam.org/peru"
+"Equatorial Guinea","GNQ","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Greece","GRC","ell","Greek",,,,,,,
+"Grenada","GRD","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Greenland","GRL","kal","Greenlandic",,,,,,,
+"Guatemala","GTM","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"French Guiana","GUF","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Guam","GUM","cha","Chamorro",,,,,,,
+"Guam","GUM","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Guam","GUM","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Guyana","GUY","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Hong Kong","HKG","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Hong Kong","HKG","zho","Chinese",,,,,,,
+"Heard Island and McDonald Islands","HMD","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Honduras","HND","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Croatia","HRV","hrv","Croatian",,,,,,,
+"Haiti","HTI","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Haiti","HTI","hat","Haitian Creole",,,,,,,
+"Hungary","HUN","hun","Hungarian",,,,,,,
+"Indonesia","IDN","ind","Indonesian","indonésien","kalkun","","Calicut","Calicut en Inde","non","https://en.wiktionary.org/wiki/kalkun#Indonesian"
+"Isle of Man","IMN","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Isle of Man","IMN","glv","Manx",,,,,,,
+"India","IND","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"India","IND","hin","Hindi","hindi","पीरू","pīrū","Pérou ?","Pérou","oui","https://en.wiktionary.org/wiki/पीरू"
+"India","IND","tam","Tamil",,,,,,,
+"British Indian Ocean Territory","IOT","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Ireland","IRL","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Ireland","IRL","gle","Irish",,,,,,,
+"Iran","IRN","fas","Persian (Farsi)",,,,,,,
+"Iraq","IRQ","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Iraq","IRQ","arc","Aramaic",,,,,,,
+"Iraq","IRQ","ckb","Sorani",,,,,,,
+"Iceland","ISL","isl","Icelandic",,,,,,,
+"Israel","ISR","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Israel","ISR","heb","Hebrew","hébreu","תרנגול הודו","tarnegol hodu","Inde","Inde","non","https://en.wiktionary.org/wiki/תרנגול_הודו"
+"Italy","ITA","ita","Italian","italien","tacchino","","Autres noms","Cri","non","https://www.treccani.it/vocabolario/tacchino/"
+"Jamaica","JAM","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Jamaica","JAM","jam","Jamaican Patois",,,,,,,
+"Jersey","JEY","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Jersey","JEY","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Jersey","JEY","nrf","Jèrriais",,,,,,,
+"Jordan","JOR","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Japan","JPN","jpn","Japanese","japonais","七面鳥","shichimenchō","Autres noms","Oiseau aux sept faces","non","https://kotobank.jp/word/七面鳥-520933"
+"Kazakhstan","KAZ","kaz","Kazakh",,,,,,,
+"Kazakhstan","KAZ","rus","Russian","russe","индюк","indyuk","Inde","Inde","non","https://en.wiktionary.org/wiki/индюк#Russian"
+"Kenya","KEN","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Kenya","KEN","swa","Swahili",,,,,,,
+"Kyrgyzstan","KGZ","kir","Kyrgyz",,,,,,,
+"Kyrgyzstan","KGZ","rus","Russian","russe","индюк","indyuk","Inde","Inde","non","https://en.wiktionary.org/wiki/индюк#Russian"
+"Cambodia","KHM","khm","Khmer",,,,,,,
+"Kiribati","KIR","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Kiribati","KIR","gil","Gilbertese",,,,,,,
+"Saint Kitts and Nevis","KNA","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"South Korea","KOR","kor","Korean","coréen","칠면조","chilmyeonjo","Autres noms","Oiseau aux sept faces","non","https://en.wiktionary.org/wiki/칠면조"
+"Kosovo","UNK","sqi","Albanian",,,,,,,
+"Kosovo","UNK","srp","Serbian",,,,,,,
+"Kuwait","KWT","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Laos","LAO","lao","Lao",,,,,,,
+"Lebanon","LBN","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Lebanon","LBN","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Liberia","LBR","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Libya","LBY","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Saint Lucia","LCA","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Liechtenstein","LIE","deu","German","allemand","Truthahn","","Autres noms","Parade menaçante","non","https://www.duden.de/rechtschreibung/Truthahn"
+"Sri Lanka","LKA","sin","Sinhala",,,,,,,
+"Sri Lanka","LKA","tam","Tamil",,,,,,,
+"Lesotho","LSO","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Lesotho","LSO","sot","Sotho",,,,,,,
+"Lithuania","LTU","lit","Lithuanian",,,,,,,
+"Luxembourg","LUX","deu","German","allemand","Truthahn","","Autres noms","Parade menaçante","non","https://www.duden.de/rechtschreibung/Truthahn"
+"Luxembourg","LUX","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Luxembourg","LUX","ltz","Luxembourgish",,,,,,,
+"Latvia","LVA","lav","Latvian",,,,,,,
+"Macau","MAC","por","Portuguese","portugais","peru","","Pérou ?","Pérou","oui","https://dicionario.priberam.org/peru"
+"Macau","MAC","zho","Chinese",,,,,,,
+"Saint Martin","MAF","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Morocco","MAR","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Morocco","MAR","ber","Berber",,,,,,,
+"Monaco","MCO","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Moldova","MDA","ron","Moldavian",,,,,,,
+"Madagascar","MDG","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Madagascar","MDG","mlg","Malagasy",,,,,,,
+"Maldives","MDV","div","Maldivian",,,,,,,
+"Mexico","MEX","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Marshall Islands","MHL","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Marshall Islands","MHL","mah","Marshallese",,,,,,,
+"North Macedonia","MKD","mkd","Macedonian",,,,,,,
+"Mali","MLI","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Malta","MLT","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Malta","MLT","mlt","Maltese",,,,,,,
+"Myanmar","MMR","mya","Burmese",,,,,,,
+"Montenegro","MNE","cnr","Montenegrin",,,,,,,
+"Mongolia","MNG","mon","Mongolian",,,,,,,
+"Northern Mariana Islands","MNP","cal","Carolinian",,,,,,,
+"Northern Mariana Islands","MNP","cha","Chamorro",,,,,,,
+"Northern Mariana Islands","MNP","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Mozambique","MOZ","por","Portuguese","portugais","peru","","Pérou ?","Pérou","oui","https://dicionario.priberam.org/peru"
+"Mauritania","MRT","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Montserrat","MSR","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Martinique","MTQ","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Mauritius","MUS","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Mauritius","MUS","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Mauritius","MUS","mfe","Mauritian Creole",,,,,,,
+"Malawi","MWI","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Malawi","MWI","nya","Chewa",,,,,,,
+"Malaysia","MYS","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Malaysia","MYS","msa","Malay","malais","ayam belanda","","Pays-Bas","Pays-Bas","non","https://en.wiktionary.org/wiki/ayam_belanda#Malay"
+"Mayotte","MYT","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Namibia","NAM","afr","Afrikaans",,,,,,,
+"Namibia","NAM","deu","German","allemand","Truthahn","","Autres noms","Parade menaçante","non","https://www.duden.de/rechtschreibung/Truthahn"
+"Namibia","NAM","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Namibia","NAM","her","Herero",,,,,,,
+"Namibia","NAM","hgm","Khoekhoe",,,,,,,
+"Namibia","NAM","kwn","Kwangali",,,,,,,
+"Namibia","NAM","loz","Lozi",,,,,,,
+"Namibia","NAM","ndo","Ndonga",,,,,,,
+"Namibia","NAM","tsn","Tswana",,,,,,,
+"New Caledonia","NCL","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Niger","NER","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Norfolk Island","NFK","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Norfolk Island","NFK","pih","Norfuk",,,,,,,
+"Nigeria","NGA","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Nicaragua","NIC","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Niue","NIU","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Niue","NIU","niu","Niuean",,,,,,,
+"Netherlands","NLD","nld","Dutch","néerlandais","kalkoen","","Calicut","Calicut en Inde","non","https://www.dbnl.org/tekst/_tij003200201_01/_tij003200201_01_0004.php"
+"Norway","NOR","nno","Norwegian Nynorsk",,,,,,,
+"Norway","NOR","nob","Norwegian Bokmål",,,,,,,
+"Norway","NOR","smi","Sami",,,,,,,
+"Nepal","NPL","nep","Nepali",,,,,,,
+"Nauru","NRU","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Nauru","NRU","nau","Nauru",,,,,,,
+"New Zealand","NZL","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"New Zealand","NZL","mri","Māori",,,,,,,
+"New Zealand","NZL","nzs","New Zealand Sign Language",,,,,,,
+"Oman","OMN","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Pakistan","PAK","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Pakistan","PAK","urd","Urdu",,,,,,,
+"Panama","PAN","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Pitcairn Islands","PCN","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Peru","PER","aym","Aymara",,,,,,,
+"Peru","PER","que","Quechua",,,,,,,
+"Peru","PER","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Philippines","PHL","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Philippines","PHL","fil","Filipino",,,,,,,
+"Palau","PLW","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Palau","PLW","pau","Palauan",,,,,,,
+"Papua New Guinea","PNG","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Papua New Guinea","PNG","hmo","Hiri Motu",,,,,,,
+"Papua New Guinea","PNG","tpi","Tok Pisin",,,,,,,
+"Poland","POL","pol","Polish","polonais","indyk","","Inde","Inde","non","https://en.wiktionary.org/wiki/indyk#Polish"
+"Puerto Rico","PRI","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Puerto Rico","PRI","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"North Korea","PRK","kor","Korean","coréen","칠면조","chilmyeonjo","Autres noms","Oiseau aux sept faces","non","https://en.wiktionary.org/wiki/칠면조"
+"Portugal","PRT","por","Portuguese","portugais","peru","","Pérou ?","Pérou","oui","https://dicionario.priberam.org/peru"
+"Paraguay","PRY","grn","Guaraní",,,,,,,
+"Paraguay","PRY","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"Palestine","PSE","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"French Polynesia","PYF","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Qatar","QAT","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Réunion","REU","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Romania","ROU","ron","Romanian",,,,,,,
+"Russia","RUS","rus","Russian","russe","индюк","indyuk","Inde","Inde","non","https://en.wiktionary.org/wiki/индюк#Russian"
+"Rwanda","RWA","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Rwanda","RWA","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Rwanda","RWA","kin","Kinyarwanda",,,,,,,
+"Saudi Arabia","SAU","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Sudan","SDN","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Sudan","SDN","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Senegal","SEN","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Singapore","SGP","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Singapore","SGP","msa","Malay","malais","ayam belanda","","Pays-Bas","Pays-Bas","non","https://en.wiktionary.org/wiki/ayam_belanda#Malay"
+"Singapore","SGP","tam","Tamil",,,,,,,
+"Singapore","SGP","zho","Chinese",,,,,,,
+"South Georgia","SGS","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Svalbard and Jan Mayen","SJM","nor","Norwegian",,,,,,,
+"Solomon Islands","SLB","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Sierra Leone","SLE","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"El Salvador","SLV","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"San Marino","SMR","ita","Italian","italien","tacchino","","Autres noms","Cri","non","https://www.treccani.it/vocabolario/tacchino/"
+"Somalia","SOM","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Somalia","SOM","som","Somali",,,,,,,
+"Saint Pierre and Miquelon","SPM","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Serbia","SRB","srp","Serbian",,,,,,,
+"South Sudan","SSD","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"São Tomé and Príncipe","STP","por","Portuguese","portugais","peru","","Pérou ?","Pérou","oui","https://dicionario.priberam.org/peru"
+"Suriname","SUR","nld","Dutch","néerlandais","kalkoen","","Calicut","Calicut en Inde","non","https://www.dbnl.org/tekst/_tij003200201_01/_tij003200201_01_0004.php"
+"Slovakia","SVK","slk","Slovak",,,,,,,
+"Slovenia","SVN","slv","Slovene",,,,,,,
+"Sweden","SWE","swe","Swedish","suédois","kalkon","","Calicut","Calicut en Inde","non","https://svenska.se/?activeTab=saob&id=9340453&exactMatch=true&q=kalkon"
+"Eswatini","SWZ","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Eswatini","SWZ","ssw","Swazi",,,,,,,
+"Sint Maarten","SXM","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Sint Maarten","SXM","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Sint Maarten","SXM","nld","Dutch","néerlandais","kalkoen","","Calicut","Calicut en Inde","non","https://www.dbnl.org/tekst/_tij003200201_01/_tij003200201_01_0004.php"
+"Seychelles","SYC","crs","Seychellois Creole",,,,,,,
+"Seychelles","SYC","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Seychelles","SYC","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Syria","SYR","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Turks and Caicos Islands","TCA","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Chad","TCD","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Chad","TCD","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Togo","TGO","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Thailand","THA","tha","Thai",,,,,,,
+"Tajikistan","TJK","rus","Russian","russe","индюк","indyuk","Inde","Inde","non","https://en.wiktionary.org/wiki/индюк#Russian"
+"Tajikistan","TJK","tgk","Tajik",,,,,,,
+"Tokelau","TKL","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Tokelau","TKL","smo","Samoan",,,,,,,
+"Tokelau","TKL","tkl","Tokelauan",,,,,,,
+"Turkmenistan","TKM","rus","Russian","russe","индюк","indyuk","Inde","Inde","non","https://en.wiktionary.org/wiki/индюк#Russian"
+"Turkmenistan","TKM","tuk","Turkmen",,,,,,,
+"Timor-Leste","TLS","por","Portuguese","portugais","peru","","Pérou ?","Pérou","oui","https://dicionario.priberam.org/peru"
+"Timor-Leste","TLS","tet","Tetum",,,,,,,
+"Tonga","TON","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Tonga","TON","ton","Tongan",,,,,,,
+"Trinidad and Tobago","TTO","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Tunisia","TUN","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"Türkiye","TUR","tur","Turkish","turc","hindi","","Inde","Inde","non","https://en.wiktionary.org/wiki/hindi#Turkish"
+"Tuvalu","TUV","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Tuvalu","TUV","tvl","Tuvaluan",,,,,,,
+"Taiwan","TWN","zho","Chinese",,,,,,,
+"Tanzania","TZA","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Tanzania","TZA","swa","Swahili",,,,,,,
+"Uganda","UGA","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Uganda","UGA","swa","Swahili",,,,,,,
+"Ukraine","UKR","ukr","Ukrainian",,,,,,,
+"United States Minor Outlying Islands","UMI","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Uruguay","URY","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"United States","USA","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Uzbekistan","UZB","rus","Russian","russe","индюк","indyuk","Inde","Inde","non","https://en.wiktionary.org/wiki/индюк#Russian"
+"Uzbekistan","UZB","uzb","Uzbek",,,,,,,
+"Vatican City","VAT","ita","Italian","italien","tacchino","","Autres noms","Cri","non","https://www.treccani.it/vocabolario/tacchino/"
+"Vatican City","VAT","lat","Latin",,,,,,,
+"Saint Vincent and the Grenadines","VCT","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Venezuela","VEN","spa","Spanish","espagnol","pavo","","Autres noms","Paon","non","https://www.rae.es/drae2001/pavo"
+"British Virgin Islands","VGB","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"United States Virgin Islands","VIR","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Vietnam","VNM","vie","Vietnamese",,,,,,,
+"Vanuatu","VUT","bis","Bislama",,,,,,,
+"Vanuatu","VUT","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Vanuatu","VUT","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Wallis and Futuna","WLF","fra","French","français","dinde","","Inde","Inde","non","https://www.cnrtl.fr/etymologie/dinde"
+"Samoa","WSM","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Samoa","WSM","smo","Samoan",,,,,,,
+"Yemen","YEM","ara","Arabic","arabe","ديك رومي","dīk rūmī","Autres noms","Rûm (romain)","non","https://en.wiktionary.org/wiki/ديك_رومي"
+"South Africa","ZAF","afr","Afrikaans",,,,,,,
+"South Africa","ZAF","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"South Africa","ZAF","nbl","Southern Ndebele",,,,,,,
+"South Africa","ZAF","nso","Northern Sotho",,,,,,,
+"South Africa","ZAF","sot","Southern Sotho",,,,,,,
+"South Africa","ZAF","ssw","Swazi",,,,,,,
+"South Africa","ZAF","tsn","Tswana",,,,,,,
+"South Africa","ZAF","tso","Tsonga",,,,,,,
+"South Africa","ZAF","ven","Venda",,,,,,,
+"South Africa","ZAF","xho","Xhosa",,,,,,,
+"South Africa","ZAF","zul","Zulu",,,,,,,
+"Zambia","ZMB","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Zimbabwe","ZWE","bwg","Chibarwe",,,,,,,
+"Zimbabwe","ZWE","eng","English","anglais","turkey","","Turquie","Turquie","non","https://www.merriam-webster.com/dictionary/turkey"
+"Zimbabwe","ZWE","kck","Kalanga",,,,,,,
+"Zimbabwe","ZWE","khi","Khoisan",,,,,,,
+"Zimbabwe","ZWE","ndc","Ndau",,,,,,,
+"Zimbabwe","ZWE","nde","Northern Ndebele",,,,,,,
+"Zimbabwe","ZWE","nya","Chewa",,,,,,,
+"Zimbabwe","ZWE","sna","Shona",,,,,,,
+"Zimbabwe","ZWE","sot","Sotho",,,,,,,
+"Zimbabwe","ZWE","toi","Tonga",,,,,,,
+"Zimbabwe","ZWE","tsn","Tswana",,,,,,,
+"Zimbabwe","ZWE","tso","Tsonga",,,,,,,
+"Zimbabwe","ZWE","ven","Venda",,,,,,,
+"Zimbabwe","ZWE","xho","Xhosa",,,,,,,
+"Zimbabwe","ZWE","zib","Zimbabwean Sign Language",,,,,,,
