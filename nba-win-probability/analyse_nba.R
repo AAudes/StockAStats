@@ -256,10 +256,129 @@ calibration_par_tranche <- function(donnees, prediction, nom) {
   resume
 }
 
-creer_graphique_probabilites <- function(modele, sortie) {
+etiquette_probabilite <- function(probabilite) {
+  if (any(!is.finite(probabilite) | probabilite < 0 | probabilite > 1)) {
+    stop("Probabilité hors de l'intervalle [0, 1].")
+  }
+  ifelse(
+    probabilite < 0.01, "<1 %",
+    ifelse(probabilite > 0.99, ">99 %",
+           paste0(round(100 * probabilite), " %"))
+  )
+}
+
+dessiner_probabilites <- function(grille, sortie) {
   if (!requireNamespace("ggplot2", quietly = TRUE)) {
     stop("Le package ggplot2 est requis pour produire le graphique.")
   }
+  etiquettes <- c(
+    "0–1 %", "1–5 %", "5–10 %", "10–25 %", "25–50 %",
+    "50–75 %", "75–90 %", "90–95 %", "95–99 %", "99–100 %"
+  )
+  grille$tranche <- cut(
+    grille$probability_home_win,
+    breaks = c(0, 0.01, 0.05, 0.10, 0.25, 0.50, 0.75, 0.90, 0.95, 0.99, 1),
+    labels = etiquettes, include.lowest = TRUE, right = FALSE
+  )
+  if (anyNA(grille$tranche)) stop("Probabilités invalides sur la grille.")
+  reperes <- grille[
+    grille$seconds_remaining %in% c(240, 60) &
+      grille$score_margin_home %in% c(-10, -5, 0, 5, 10),
+    , drop = FALSE
+  ]
+  reperes$etiquette <- etiquette_probabilite(reperes$probability_home_win)
+  niveaux <- c(0.05, 0.25, 0.50, 0.75, 0.95)
+  matrice <- stats::xtabs(
+    probability_home_win ~ seconds_remaining + score_margin_home,
+    data = grille
+  )
+  contours <- grDevices::contourLines(
+    x = as.numeric(rownames(matrice)), y = as.numeric(colnames(matrice)),
+    z = unclass(matrice), levels = niveaux
+  )
+  etiquettes_contours <- do.call(rbind, lapply(niveaux, function(niveau) {
+    morceaux <- contours[vapply(contours, function(x) x$level == niveau, logical(1))]
+    if (length(morceaux) == 0L) stop("Courbe de niveau introuvable : ", niveau)
+    points <- do.call(rbind, lapply(morceaux, function(x) {
+      data.frame(seconds_remaining = x$x, score_margin_home = x$y)
+    }))
+    point <- points[which.min(abs(points$seconds_remaining - 540)), , drop = FALSE]
+    point$etiquette <- etiquette_probabilite(niveau)
+    point
+  }))
+
+  graphique <- ggplot2::ggplot(
+    grille,
+    ggplot2::aes(
+      x = seconds_remaining,
+      y = score_margin_home,
+      fill = tranche
+    )
+  ) +
+    ggplot2::geom_raster() +
+    ggplot2::geom_contour(
+      breaks = niveaux,
+      colour = "#172D3A", alpha = 0.7, linewidth = 0.4,
+      inherit.aes = FALSE,
+      mapping = ggplot2::aes(
+        x = seconds_remaining, y = score_margin_home, z = probability_home_win
+      )
+    ) +
+    ggplot2::geom_label(
+      data = reperes, ggplot2::aes(label = etiquette),
+      fill = "white", colour = "#172D3A", alpha = 0.92,
+      size = 3.7, linewidth = 0, fontface = "bold",
+      show.legend = FALSE
+    ) +
+    ggplot2::geom_label(
+      data = etiquettes_contours,
+      ggplot2::aes(x = seconds_remaining, y = score_margin_home, label = etiquette),
+      inherit.aes = FALSE, fill = "white", colour = "#172D3A",
+      size = 3.4, linewidth = 0.3, label.padding = grid::unit(0.12, "lines"),
+      show.legend = FALSE
+    ) +
+    ggplot2::scale_x_reverse(
+      breaks = c(seq(720, 0, by = -120), 60),
+      labels = function(x) paste0(x %/% 60, " min")
+    ) +
+    ggplot2::scale_y_continuous(breaks = seq(-20, 20, by = 5)) +
+    ggplot2::scale_fill_manual(
+      values = c(
+        "#7F3B08", "#B35806", "#E08214", "#FDB863", "#FEE0B6",
+        "#D1E5F0", "#92C5DE", "#4393C3", "#2166AC", "#053061"
+      ),
+      drop = FALSE,
+      guide = ggplot2::guide_legend(reverse = TRUE)
+    ) +
+    ggplot2::labs(
+      title = "Probabilité de victoire de l'équipe à domicile",
+      subtitle = "Courbes : mêmes probabilités · Encadrés à 4 et 1 min : valeurs estimées",
+      x = "Temps restant au quatrième quart-temps",
+      y = "Écart domicile − extérieur (points)",
+      fill = "Chances de\nvictoire",
+      caption = paste(
+        "Modèle score-temps, évalué sur les saisons 2023–2025.",
+        "Valeurs arrondies ; <1 % et >99 % ne signifient pas 0 % ou 100 %."
+      )
+    ) +
+    ggplot2::theme_minimal(base_size = 12) +
+    ggplot2::theme(
+      plot.title = ggplot2::element_text(
+        face = "bold", colour = "#233A4D", size = 17
+      ),
+      plot.subtitle = ggplot2::element_text(colour = "#536B7B"),
+      plot.caption = ggplot2::element_text(
+        size = 9, colour = "#647782", hjust = 0
+      ),
+      legend.key.height = grid::unit(0.55, "cm"),
+      panel.grid = ggplot2::element_blank()
+    )
+  ggplot2::ggsave(
+    sortie, graphique, width = 10, height = 7, dpi = 180, bg = "white"
+  )
+}
+
+creer_graphique_probabilites <- function(modele, sortie) {
   grille <- expand.grid(
     score_margin_home = seq(-20, 20, by = 1),
     seconds_remaining = seq(720, 0, by = -5)
@@ -274,50 +393,7 @@ creer_graphique_probabilites <- function(modele, sortie) {
     grille, file.path("graphs", "probabilites-modele-score-temps.csv"),
     row.names = FALSE, fileEncoding = "UTF-8"
   )
-
-  graphique <- ggplot2::ggplot(
-    grille,
-    ggplot2::aes(
-      x = seconds_remaining,
-      y = score_margin_home,
-      fill = probability_home_win
-    )
-  ) +
-    ggplot2::geom_raster() +
-    ggplot2::scale_x_reverse(
-      breaks = seq(720, 0, by = -120),
-      labels = function(x) paste0(x %/% 60, " min")
-    ) +
-    ggplot2::scale_fill_gradient2(
-      low = "#C6534A", mid = "#F5F3EC", high = "#367A68",
-      midpoint = 0.5, limits = c(0, 1),
-      labels = function(x) paste0(round(100 * x), " %")
-    ) +
-    ggplot2::labs(
-      title = "Probabilité de victoire de l'équipe à domicile",
-      subtitle = "Modèle fondé sur le score et le temps ; saison régulière et playoffs",
-      x = "Temps restant au quatrième quart-temps",
-      y = "Écart domicile − extérieur (points)",
-      fill = "Victoire\ndomicile",
-      caption = paste(
-        "Modèle évalué sur les saisons 2023–2025 ;",
-        "états toutes les 15 secondes, puis toutes les 5 secondes dans la dernière minute."
-      )
-    ) +
-    ggplot2::theme_minimal(base_size = 12) +
-    ggplot2::theme(
-      plot.title = ggplot2::element_text(
-        face = "bold", colour = "#233A4D", size = 17
-      ),
-      plot.subtitle = ggplot2::element_text(colour = "#536B7B"),
-      plot.caption = ggplot2::element_text(
-        size = 9, colour = "#647782", hjust = 0
-      ),
-      panel.grid = ggplot2::element_blank()
-    )
-  ggplot2::ggsave(
-    sortie, graphique, width = 10, height = 7, dpi = 180, bg = "white"
-  )
+  dessiner_probabilites(grille, sortie)
   grille
 }
 

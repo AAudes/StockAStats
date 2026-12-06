@@ -66,4 +66,10 @@ stopifnot(mesure$matchs == 2L)
 stopifnot(mesure$etats == 4L)
 stopifnot(mesure$brier > 0, mesure$brier < 0.1)
 
+stopifnot(identical(
+  etiquette_probabilite(c(0, 0.009, 0.01, 0.5, 0.99, 0.991, 1)),
+  c("<1 %", "<1 %", "1 %", "50 %", "99 %", ">99 %", ">99 %")
+))
+stopifnot(inherits(try(etiquette_probabilite(1.1), silent = TRUE), "try-error"))
+
 message("Tests NBA réussis.")

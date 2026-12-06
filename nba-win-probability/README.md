@@ -24,6 +24,11 @@ Le script d'analyse traite chaque saison séparément, puis produit les états d
 match, les métriques et les graphiques dans `graphs/`.
 Le fichier `etats-quatrieme-quart.csv`, volumineux et dérivé des données
 brutes, reste local et n'est pas versionné.
+La carte de probabilités utilise des tranches orange et bleues, plutôt que
+rouges et vertes, pour faciliter la lecture en cas de daltonisme. Des courbes
+de niveau indiquent les seuils 5 %, 25 %, 50 %, 75 % et 95 %, et les valeurs
+à 4 et 1 minute sont inscrites directement. Les probabilités inférieures à 1 %
+et supérieures à 99 % sont respectivement notées « <1 % » et « >99 % ».
 
 ## Données et définition des états
 
