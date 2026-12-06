@@ -14,8 +14,9 @@ Rscript analyse_qui_est_ce.R 10000 20261206
 ```
 
 Le script écrit les distributions, les indicateurs, les comparaisons de
-parties et deux graphiques dans `graphs/`. Les simulations des méthodes 1 et 2
-utilisent une graine fixe ; la méthode 3 évalue les 24 personnages.
+parties, la liste des répartitions simples et l'arbre des trois premières
+questions dans `graphs/`, avec trois graphiques. Les simulations des méthodes 1
+et 2 utilisent une graine fixe ; la méthode 3 évalue les 24 personnages.
 Le générateur est fixé à Mersenne-Twister avec les méthodes d'inversion et de
 rejet afin de rendre les tirages reproductibles sur les versions récentes de R.
 

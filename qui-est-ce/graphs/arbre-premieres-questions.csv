@@ -1,0 +1,38 @@
+"id","niveau","x","y","type","label","pool","personnages"
+"racine",0,4.5,3,"question","Q1
+cheveux blonds OU cheveux marron OU femme
+24 candidats",24,"ALEX, ALFRED, ANITA, ANNE, BERNARD, BILL, CHARLES, CLAIRE, DAVID, ERIC, FRANS, GEORGE, HERMAN, JOE, MARIA, MAX, PAUL, PETER, PHILIP, RICHARD, ROBERT, SAM, SUSAN, TOM"
+"racine-oui",1,2.5,2,"question","Q2
+cheveux blonds OU cheveux roux
+12 candidats",12,"ANITA, ANNE, BERNARD, CHARLES, CLAIRE, DAVID, ERIC, JOE, MARIA, RICHARD, ROBERT, SUSAN"
+"racine-oui-oui",2,1.5,1,"question","Q3
+femme OU moustache
+6 candidats",6,"ANITA, CHARLES, CLAIRE, DAVID, ERIC, JOE"
+"racine-oui-oui-oui",3,1,0,"reste","Après 3 questions
+3 candidats",3,"ANITA, CHARLES, CLAIRE"
+"racine-oui-oui-non",3,2,0,"reste","Après 3 questions
+3 candidats",3,"DAVID, ERIC, JOE"
+"racine-oui-non",2,3.5,1,"question","Q3
+femme
+6 candidats",6,"ANNE, BERNARD, MARIA, RICHARD, ROBERT, SUSAN"
+"racine-oui-non-oui",3,3,0,"reste","Après 3 questions
+3 candidats",3,"ANNE, MARIA, SUSAN"
+"racine-oui-non-non",3,4,0,"reste","Après 3 questions
+3 candidats",3,"BERNARD, RICHARD, ROBERT"
+"racine-non",1,6.5,2,"question","Q2
+cheveux roux OU yeux bleus
+12 candidats",12,"ALEX, ALFRED, BILL, FRANS, GEORGE, HERMAN, MAX, PAUL, PETER, PHILIP, SAM, TOM"
+"racine-non-oui",2,5.5,1,"question","Q3
+yeux bleus
+6 candidats",6,"ALFRED, BILL, FRANS, HERMAN, PETER, TOM"
+"racine-non-oui-oui",3,5,0,"reste","Après 3 questions
+3 candidats",3,"ALFRED, PETER, TOM"
+"racine-non-oui-non",3,6,0,"reste","Après 3 questions
+3 candidats",3,"BILL, FRANS, HERMAN"
+"racine-non-non",2,7.5,1,"question","Q3
+cheveux noirs
+6 candidats",6,"ALEX, GEORGE, MAX, PAUL, PHILIP, SAM"
+"racine-non-non-oui",3,7,0,"reste","Après 3 questions
+3 candidats",3,"ALEX, MAX, PHILIP"
+"racine-non-non-non",3,8,0,"reste","Après 3 questions
+3 candidats",3,"GEORGE, PAUL, SAM"
