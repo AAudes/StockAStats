@@ -1,0 +1,16 @@
+"personnage_1","personnage_2","scenes_communes","scenes_a_deux","indice_jaccard"
+"Rachel","Monica",797,53,0.378802281368821
+"Rachel","Phoebe",785,69,0.389191869112543
+"Rachel","Joey",725,71,0.331504343850023
+"Rachel","Chandler",686,22,0.30048182216382
+"Rachel","Ross",861,181,0.427083333333333
+"Monica","Phoebe",820,65,0.418154003059663
+"Monica","Joey",724,29,0.334102445777573
+"Monica","Chandler",974,164,0.493414387031408
+"Monica","Ross",681,30,0.313103448275862
+"Phoebe","Joey",710,65,0.341018251681076
+"Phoebe","Chandler",701,21,0.32635009310987
+"Phoebe","Ross",671,42,0.321668264621285
+"Joey","Chandler",920,131,0.451201569396763
+"Joey","Ross",720,55,0.335351653469958
+"Chandler","Ross",750,42,0.344986200551978
