@@ -1,7 +1,6 @@
 # Toilettes publiques à Paris
 
-Reprise de l'[article de 2020](https://stockastats.blogspot.com/2020/04/carte-des-toilettes-publiques-de-paris.html) :
-carte des équipements et estimation des temps de marche sur un réseau approché.
+Carte des équipements et estimation des temps de marche sur un réseau approché.
 
 ## Reproduire
 

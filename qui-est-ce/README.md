@@ -1,8 +1,7 @@
 # Qui-est-ce ? stratégie de questions
 
-Reprise de l'[article publié en 2019](https://stockastats.blogspot.com/2019/12/comment-battre-votre-neveu-qui-est-ce.html).
 L'analyse compare quatre façons de réduire les 24 personnages du plateau
-classique à partir des caractéristiques physiques publiées dans le billet.
+classique à partir de leurs caractéristiques physiques.
 
 ## Reproduire
 

@@ -1,6 +1,7 @@
 # Réchauffement climatique
 
-Reprise actualisée de l'[article Blogspot de 2019](https://stockastats.blogspot.com/2019/07/rechauffement-climatique.html).
+Analyse des tendances mondiales et d'un indicateur exploratoire construit à
+partir des stations françaises.
 
 ## Reproduire
 
@@ -55,7 +56,6 @@ pas à elles seules à attribuer les causes du réchauffement.
   anomalies globales mensuelles mises à jour par la NASA.
 - Météo-France, [Longues Séries Homogénéisées](https://www.data.gouv.fr/datasets/donnees-changement-climatique-lsh-longues-series-homogeneisees),
   Licence Ouverte / Open Licence 2.0.
-- Source de l'article initial : [Stock à Stats, 21 juillet 2019](https://stockastats.blogspot.com/2019/07/rechauffement-climatique.html).
 
 Météo-France indique une hausse d'environ 2,2 °C sur 2016-2025 par rapport au
 début du XXe siècle dans sa synthèse publiée en décembre 2026. Cette estimation

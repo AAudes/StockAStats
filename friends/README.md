@@ -1,6 +1,6 @@
 # Friends : cooccurrences des personnages
 
-Reprise actualisée de l'[article de 2020](https://stockastats.blogspot.com/2020/05/friends.html), qui compare les scènes parlées par les six personnages principaux.
+Comparaison des scènes parlées par les six personnages principaux.
 
 ## Reproduire
 
@@ -22,9 +22,8 @@ scènes avec la combinaison saison-épisode-scène, puis ne conserve que la
 présence ou l'absence de réplique des six personnages principaux. Une même
 personne ne compte qu'une fois par scène.
 
-Le package annonce 67 373 répliques et 3 107 scènes. L'article de 2020 en
-comptait 2 857 : les sources et découpages ne sont donc pas identiques, et les
-chiffres ne sont pas directement comparables.
+Le package annonce 67 373 répliques et 3 107 scènes. Une scène est comptée une
+seule fois par personnage, quel que soit le nombre de ses répliques.
 
 Les fichiers `graphs/` ne contiennent que des agrégats : cooccurrences par
 paire, scènes parlées par personnage, trios et indicateurs, ainsi que les

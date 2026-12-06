@@ -1,7 +1,6 @@
 # Voyager en ligne droite
 
-Reprise de l'[article de 2020](https://stockastats.blogspot.com/2020/02/voyager-en-ligne-droite.html) :
-combien de pays et territoires peut-on rencontrer en suivant un parallèle,
+Combien de pays et territoires peut-on rencontrer en suivant un parallèle,
 un méridien ou un grand cercle ?
 
 ## Reproduire

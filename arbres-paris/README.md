@@ -1,7 +1,6 @@
 # Les arbres recensés à Paris
 
-Reprise de l'[article de 2020](https://stockastats.blogspot.com/2020/04/cartes-de-paris-des-arbres-et-des.html) :
-carte des arbres, densités par arrondissement et principaux genres botaniques.
+Carte des arbres recensés, densités par arrondissement et principaux genres botaniques.
 
 ## Reproduire
 

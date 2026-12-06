@@ -1,8 +1,7 @@
 # Couleur moyenne des drapeaux
 
-Reprise de l'[article de 2020](https://stockastats.blogspot.com/2020/04/average-color-of-national-flags.html) :
-une carte mondiale et une comparaison des couleurs présentes dans quelques
-drapeaux.
+Une carte mondiale des couleurs moyennes et une comparaison des couleurs
+présentes dans quelques drapeaux.
 
 ## Reproduire
 

@@ -1,7 +1,6 @@
 # Boggle : simulation de grilles
 
-Reprise de l'[article de 2020](https://stockastats.blogspot.com/2020/09/boggle.html) :
-un million de grilles simulées, leur score théorique et leurs mots.
+Un million de grilles simulées, leur score théorique et leurs mots.
 
 ## Reproduire
 
@@ -46,8 +45,7 @@ la validité en tournoi et ne contient pas tous les mots du français.
 
 Les 16 dés utilisés sont ceux de la version internationale décrite par
 [Wikipédia : Boggle](https://fr.wikipedia.org/wiki/Boggle), contributeurs de
-Wikipédia, CC BY-SA 4.0. D'autres versions des dés existent et nous ne savons
-pas si l'article de 2020 utilisait exactement la même configuration.
+Wikipédia, CC BY-SA 4.0. D'autres versions des dés existent.
 Chaque face est tirée avec une probabilité 1/6, puis les dés sont placés
 uniformément au hasard dans la grille. La face notée `Q` dans le code représente
 la case `QU` : elle fournit deux lettres en occupant une seule case.

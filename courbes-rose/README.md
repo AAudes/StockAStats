@@ -1,6 +1,6 @@
 # Courbes de Rose
 
-Recréation modernisée de l'[article de 2019](https://stockastats.blogspot.com/2019/02/les-courbes-de-rose.html).
+Comparaison de 36 courbes de Rose pour des rapports entre entiers de 1 à 6.
 
 ## Reproduire
 

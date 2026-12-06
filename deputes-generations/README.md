@@ -1,7 +1,6 @@
 # Les générations de députés
 
-Reprise de l'[article de 2021](https://stockastats.blogspot.com/2021/03/quelles-generations-de-deputes-ont.html),
-pour les dix-sept législatures de la Ve République, avec une répartition par
+Analyse des dix-sept législatures de la Ve République, avec une répartition par
 décennie de naissance et un indicateur d'âge.
 
 ## Reproduire les graphiques

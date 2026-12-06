@@ -1,7 +1,6 @@
 # La chèvre et le champ carré
 
-Reprise de l'[article de 2019](https://stockastats.blogspot.com/2019/05/que-faire-de-votre-chevre.html) :
-quelle longueur de corde donne accès à la moitié d'un champ carré ?
+Quelle longueur de corde donne accès à la moitié d'un champ carré ?
 
 ## Reproduire
 

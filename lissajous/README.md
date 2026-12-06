@@ -1,6 +1,6 @@
 # Courbes de Lissajous
 
-Recréation modernisée de l'[article de 2019](https://stockastats.blogspot.com/2019/02/les-courbes-de-lissajous.html).
+Grille et animation de 49 courbes de Lissajous pour des fréquences de 1 à 7.
 
 ## Reproduire
 

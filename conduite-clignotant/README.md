@@ -1,8 +1,7 @@
 # Influence du clignotant
 
-Reprise de l'[expérience publiée en avril 2020](https://stockastats.blogspot.com/2020/04/votre-conduite-influence-t-elle-les.html).
-L'auteur avait observé le comportement du véhicule qui le suivait selon qu'il
-actionnait ou non son propre clignotant à un carrefour.
+Analyse agrégée d'une expérience personnelle sur l'utilisation du clignotant
+par le véhicule suiveur selon que le conducteur précédent signalait ou non.
 
 ## Reproduire
 
@@ -37,6 +36,5 @@ négligeant la sécurité routière ou l'usage requis des clignotants.
 
 ## Sources
 
-- Données agrégées et description du protocole : [Stock à Stats, 12 avril 2020](https://stockastats.blogspot.com/2020/04/votre-conduite-influence-t-elle-les.html).
 - Seuls les comptes agrégés sont enregistrés dans ce dépôt ; aucune donnée
   permettant d'identifier les conducteurs n'est disponible.
