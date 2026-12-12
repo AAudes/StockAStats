@@ -1,0 +1,4 @@
+"code","score_detail","part_surface_detail","convergence_detail","source_detail","nom","nom_source","forme","score","part_surface","convergence","rapport_cotes"
+"GNQ",0.911520540163173,0.925024874412289,0,"Natural Earth 1:10m","Guinée équatoriale","Equatorial Guinea","rectangle",0.917524781574976,0.927206459960598,1,1.4869127811019
+"EGY",0.902522589813707,0.999811285706386,0,"Natural Earth 1:10m","Égypte","Egypt","rectangle",0.902531330274421,1,0,1.06884295314243
+"LSO",0.885367733216608,1,0,"Natural Earth 1:10m","Lesotho","Lesotho","rectangle",0.888053762495696,1,0,1.47976166841402

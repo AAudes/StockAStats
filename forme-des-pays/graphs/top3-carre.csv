@@ -1,0 +1,4 @@
+"code","score_detail","part_surface_detail","convergence_detail","source_detail","nom","nom_source","forme","score","part_surface","convergence"
+"EGY",0.891257264981801,0.999811285706386,0,"Natural Earth 1:10m","Égypte","Egypt","carre",0.89116439437141,1,0
+"SDN",0.845740431699228,0.999982075888883,0,"Natural Earth 1:10m","Soudan","Sudan","carre",0.845829288935663,1,0
+"CIV",0.843571431550164,0.999798172666548,0,"Natural Earth 1:10m","Côte d'Ivoire","Ivory Coast","carre",0.845181297625139,0.999793932163905,0
