@@ -1,0 +1,4 @@
+"code","score","score_reference","convergence","convergence_reference","nom","ecart_points","forme","reference","n_candidats","n_non_convergents"
+"EGY",0.891257264981801,0.780676203952484,0,0,"Égypte",11.0581061029317,"carre","cercle",55,2
+"AGO",0.811598779519266,0.743268055680945,0,0,"Angola",6.83307238383209,"carre","cercle",55,2
+"COL",0.774582357182307,0.71187637148733,0,0,"Colombie",6.27059856949766,"carre","cercle",55,2

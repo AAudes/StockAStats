@@ -41,6 +41,20 @@ petits pays retenus et la France avec des contours plus détaillés. Son
 classement est limité à cette présélection : il ne garantit pas que d'autres
 pays ne remonteraient pas avec les données détaillées.
 
+Pour comparer les formes, exécuter `Rscript contrastes.R hexagone` après les
+calculs mondiaux et détaillés de toutes les formes. Le script compare le score
+de la forme étudiée au cercle ; pour le rectangle et le cercle, la référence
+est le carré. Il classe les écarts en points de pourcentage et exige un score
+d'au moins 70 % pour la forme étudiée. Pour chaque comparaison, les candidats
+sont les dix meilleurs écarts mondiaux à 1:50m satisfaisant ce seuil et les
+pays déjà recalculés en détail pour les deux formes. Les deux ajustements sont
+recalculés sur le même contour détaillé ; les candidats dont l'un ne converge
+pas sont signalés et exclus. La présélection, le seuil et les références sont
+des choix exploratoires, pas une preuve de classement mondial. Les figures et
+les scores sont dans `graphs/`, avec les sources des pays illustrés ; le
+tableau complet est dans `resultats/`. Les comparaisons entre polygones à
+nombreux côtés et cercle sont particulièrement sensibles aux petits écarts.
+
 ## Mesure et limites
 
 Le score est l'aire commune au territoire et à la forme, divisée par l'aire

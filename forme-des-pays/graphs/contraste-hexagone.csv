@@ -1,0 +1,4 @@
+"code","score","score_reference","convergence","convergence_reference","nom","ecart_points","forme","reference","n_candidats","n_non_convergents"
+"AGO",0.772434437112024,0.743268055680945,0,0,"Angola",2.91663814310796,"hexagone","cercle",59,1
+"BDI",0.700980608595023,0.679149158409593,0,0,"Burundi",2.18314501854303,"hexagone","cercle",59,1
+"AZE",0.71082791798419,0.689421004906327,0,0,"Azerbaïdjan",2.1406913077863,"hexagone","cercle",59,1

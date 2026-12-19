@@ -1,0 +1,4 @@
+"code","score","score_reference","convergence","convergence_reference","nom","ecart_points","forme","reference","n_candidats","n_non_convergents"
+"ATG",0.731659714456994,0.713797491408512,0,0,"Antigua-et-Barbuda",1.7862223048482,"heptagone","cercle",58,0
+"AGO",0.756221758325097,0.743268055680945,0,0,"Angola",1.29537026441517,"heptagone","cercle",58,0
+"AZE",0.700336176460374,0.689421004906327,0,0,"Azerbaïdjan",1.09151715540465,"heptagone","cercle",58,0

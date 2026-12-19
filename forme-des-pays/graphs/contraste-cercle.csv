@@ -1,0 +1,4 @@
+"code","score","score_reference","convergence","convergence_reference","nom","ecart_points","forme","reference","n_candidats","n_non_convergents"
+"SLE",0.876623232274264,0.839615692461592,0,0,"Sierra Leone",3.70075398126717,"cercle","carre",52,2
+"MKD",0.773090814298057,0.742409006313727,0,0,"Macédoine du Nord",3.06818079843302,"cercle","carre",52,2
+"NRU",0.795261831482384,0.764919774258228,0,0,"Nauru",3.03420572241557,"cercle","carre",52,2

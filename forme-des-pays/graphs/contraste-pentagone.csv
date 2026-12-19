@@ -1,0 +1,4 @@
+"code","score","score_reference","convergence","convergence_reference","nom","ecart_points","forme","reference","n_candidats","n_non_convergents"
+"SUR",0.857674904308918,0.815619461450534,0,0,"Suriname",4.20554428583842,"pentagone","cercle",56,0
+"KEN",0.77947686201669,0.744742490011155,0,0,"Kenya",3.47343720055354,"pentagone","cercle",56,0
+"FRA",0.801796940815483,0.771725578787242,0,0,"France",3.00713620282413,"pentagone","cercle",56,0

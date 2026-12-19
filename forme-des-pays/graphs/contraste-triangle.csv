@@ -1,0 +1,4 @@
+"code","score","score_reference","convergence","convergence_reference","nom","ecart_points","forme","reference","n_candidats","n_non_convergents"
+"MLI",0.70756511740391,0.546074298805234,0,0,"Mali",16.1490818598676,"triangle","cercle",52,2
+"NAM",0.725951820595652,0.617743576886538,0,0,"Namibie",10.8208243709113,"triangle","cercle",52,2
+"PNG",0.705225119584768,0.597484689481932,0,0,"Papouasie-Nouvelle-Guinée",10.7740430102836,"triangle","cercle",52,2

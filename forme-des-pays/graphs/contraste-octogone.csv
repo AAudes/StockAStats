@@ -1,0 +1,4 @@
+"code","score","score_reference","convergence","convergence_reference","nom","ecart_points","forme","reference","n_candidats","n_non_convergents"
+"FRA",0.784074213108083,0.771725578787242,0,0,"France",1.23486343208414,"octogone","cercle",59,0
+"KEN",0.753009638085544,0.744742490011155,0,0,"Kenya",0.826714807438966,"octogone","cercle",59,0
+"CHE",0.70196056178932,0.694262002036842,0,0,"Suisse",0.769855975247835,"octogone","cercle",59,0

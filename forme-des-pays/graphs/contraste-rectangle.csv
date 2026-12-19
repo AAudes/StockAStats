@@ -1,0 +1,4 @@
+"code","score","score_reference","convergence","convergence_reference","nom","ecart_points","forme","reference","n_candidats","n_non_convergents"
+"SWE",0.78493744694072,0.397745177436801,0,0,"Suède",38.7192269503918,"rectangle","carre",52,4
+"TGO",0.785103915418731,0.410120459714051,0,0,"Togo",37.498345570468,"rectangle","carre",52,4
+"PRT",0.815050770522508,0.482274144088812,0,0,"Portugal",33.2776626433697,"rectangle","carre",52,4
