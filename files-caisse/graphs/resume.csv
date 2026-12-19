@@ -1,0 +1,5 @@
+"strategie","libelle","attente_moyenne","gain_moyen","gagne","perd","egal","changements"
+"rester","Rester",344.907088916542,0,0,0,1,NA
+"clients","Moins de clients",302.245396970983,42.6616919455592,0.278,0.0611,0.6609,0.3391
+"panier","Estimer les paniers",294.246230451334,50.660858465208,0.3391,0.0574,0.6035,0.3965
+"oracle","Oracle",285.118089532712,59.7889993838301,0.427,0,0.573,NA
